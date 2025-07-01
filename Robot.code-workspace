@@ -1,0 +1,40 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+            "ledc.h": "c",
+            "uart.h": "c",
+            "stdint.h": "c",
+            "servo_driver.h": "c",
+            "esp_err.h": "c",
+            "string.h": "c",
+            "queue.h": "c",
+            "esp_event.h": "c",
+            "event_groups.h": "c",
+            "stdio.h": "c",
+            "task.h": "c",
+            "esp_http_server.h": "c",
+            "http_server.h": "c",
+            "esp_log.h": "c",
+            "wifi_driver.h": "c",
+            "esp_check.h": "c",
+            "cmd_parser.h": "c",
+            "semphr.h": "c",
+            "complex": "c",
+            "esp_timer.h": "c",
+            "gait_controller.h": "c",
+            "nvs_flash.h": "c",
+            "stdbool.h": "c",
+            "nvs.h": "c",
+            "esp_netif.h": "c",
+            "esp_netif_ip_addr.h": "c",
+            "esp_netif_types.h": "c",
+            "esp_netif_defaults.h": "c",
+            "esp_wifi.h": "c"
+        }
+	}
+}

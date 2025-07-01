@@ -1,0 +1,19 @@
+// 正确的方式：
+// file1.c
+int globalVar = 42;  // 全局变量声明和初始化是允许的
+void init(void) {
+    someFunction();  // 在函数内调用其他函数
+}
+
+// 错误的方式：
+// file2.c
+int globalVar = 42;
+someFunction();  // 错误：不能在全局作用域调用函数
+
+// main.c 也遵循相同的规则
+int globalVar = 42;  // 正确：全局变量初始化
+someFunction();      // 错误：不能在全局作用域调用函数
+
+void main(void) {
+    someFunction();  // 正确：在函数内调用函数
+}
