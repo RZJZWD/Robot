@@ -1,18 +1,18 @@
 {
-  "C_Cpp.intelliSenseEngine": "default",
-  "idf.espIdfPathWin": "d:\\code\\esp32\\esp_idf\\v5.4.1\\esp-idf",
-  "idf.pythonInstallPath": "d:\\code\\esp32\\esp_idf\\tools\\tools\\idf-python\\3.11.2\\python.exe",
-  "idf.openOcdConfigs": [
-    "board/esp32-wrover-kit-3.3v.cfg"
-  ],
-  "idf.toolsPathWin": "d:\\code\\esp32\\esp_idf\\tools",
-  "idf.customExtraVars": {
-    "IDF_TARGET": "esp32"
-  },
-  "idf.flashType": "UART",
-"idf.portWin": "COM6",
-"files.associations": {
-    "esp_wifi.h": "c",
-    "wifi_driver.h": "c"
-}
+    "C_Cpp.intelliSenseEngine": "default",
+    "idf.espIdfPathWin": "d:\\code\\esp32\\esp_idf\\v5.4.1\\esp-idf",
+    "idf.pythonInstallPath": "d:\\code\\esp32\\esp_idf\\tools\\tools\\idf-python\\3.11.2\\python.exe",
+    "idf.openOcdConfigs": [
+        "board/esp32-wrover-kit-3.3v.cfg"
+    ],
+    "idf.toolsPathWin": "d:\\code\\esp32\\esp_idf\\tools",
+    "idf.customExtraVars": {
+        "IDF_TARGET": "esp32"
+    },
+    "idf.flashType": "UART",
+    "idf.portWin": "COM3",
+    "files.associations": {
+        "esp_wifi.h": "c",
+        "wifi_driver.h": "c"
+    }
 }

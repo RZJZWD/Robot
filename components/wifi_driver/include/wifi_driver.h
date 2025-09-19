@@ -20,14 +20,14 @@ extern SemaphoreHandle_t wifiStaConnectedHandle;
 #ifdef __cplusplus
 extern "C" {
 #endif
-    void wifi_init(void);
-    void wifi_config_ap(void);
-    void wifi_config_sta(wifi_info_config_t *config);
-    bool wifi_has_saved_config(void);
-    void wifi_save_config(wifi_info_config_t *config);
-    void wifi_load_config(wifi_info_config_t *config);
-    void wifi_clear_config(void);
-    void wifi_close_ap(void);
+    void wifi_init(void);       //初始化
+    void wifi_config_ap(void);  //设置ap模式
+    void wifi_config_sta(wifi_info_config_t *config);   //设置sta模式
+    bool wifi_has_saved_config(void);                   //查看是否有保存的配置
+    void wifi_save_config(wifi_info_config_t *config);  //保存wifi配置
+    void wifi_load_config(wifi_info_config_t *config);  //加载配置
+    void wifi_clear_config(void);                       //清除配置
+    void wifi_close_ap(void);                           //关闭ap模式
 
 #ifdef _cplusplus
 }

@@ -39,7 +39,6 @@ void app_main(void)
     }
     ESP_ERROR_CHECK(ret);
     wifi_clear_config();
-    // wifiStaConnectedHandle = xSemaphoreCreateBinary();
     wifi_init();
     start_webserver();
     command_init();
